@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="banner-title">
+  <title id="banner-title">ai-1-to-1-interview — Obsidian Copper Repository Banner</title>
+  <rect x="0" y="0" width="1200" height="260" fill="#151515"/>
+
+  <!-- Layered 3D back frame -->
+  <rect x="26" y="26" width="1152" height="212" rx="14" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <!-- Front frame -->
+  <rect x="18" y="18" width="1152" height="212" rx="14" fill="#151515" stroke="#C58B62" stroke-width="2.5"/>
+
+  <!-- Top Copper rail -->
+  <rect x="44" y="18" width="180" height="5" fill="#C58B62"/>
+
+  <!-- Left Icon Box (Layered 3D) -->
+  <rect x="54" y="64" width="120" height="120" rx="14" fill="#151515" stroke="#C58B62" stroke-width="1.75"/>
+  <rect x="48" y="58" width="120" height="120" rx="14" fill="#151515" stroke="#C58B62" stroke-width="2.5"/>
+  <rect x="94" y="88" width="28" height="40" rx="14" fill="none" stroke="#E5E7EB" stroke-width="2.5"/><path d="M84 118 C84 134 132 134 132 118" fill="none" stroke="#C58B62" stroke-width="2.5" stroke-linecap="round"/><line x1="108" y1="130" x2="108" y2="146" stroke="#C58B62" stroke-width="2.5" stroke-linecap="round"/><line x1="94" y1="146" x2="122" y2="146" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/><circle cx="108" cy="105" r="4" fill="#C58B62"/>
+
+  <!-- Status badge + Category -->
+  <rect x="202" y="52" width="176" height="26" rx="5" fill="#C58B62"/>
+  <text x="290.0" y="69" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#151515">ACTIVE FLAGSHIP</text>
+  <text x="394" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#C58B62">ROHITH45637 // AI INTERVIEW PLATFORM</text>
+
+  <!-- Title & Tagline -->
+  <text x="202" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#E5E7EB">ai-1-to-1-interview</text>
+  <text x="202" y="146" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#E5E7EB">1-to-1 AI mock interview platform with ATS parsing, speech interaction, and STAR scoring</text>
+
+  <!-- Tech Stack Pills -->
+    <rect x="202" y="170" width="116" height="30" rx="6" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <text x="260.0" y="189.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#E5E7EB">FastAPI</text>
+  <rect x="330" y="170" width="116" height="30" rx="6" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <text x="388.0" y="189.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#E5E7EB">React 19</text>
+  <rect x="458" y="170" width="124" height="30" rx="6" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <text x="520.0" y="189.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#E5E7EB">Gemini API</text>
+  <rect x="594" y="170" width="116" height="30" rx="6" fill="#151515" stroke="#C58B62" stroke-width="1.5"/>
+  <text x="652.0" y="189.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#E5E7EB">SQLite</text>
+
+  <!-- Right architectural accent nodes -->
+  <line x1="1030" y1="60" x2="1136" y2="60" stroke="#C58B62" stroke-width="1.5"/>
+  <circle cx="1136" cy="60" r="4" fill="#C58B62"/>
+  <line x1="1062" y1="76" x2="1136" y2="76" stroke="#E5E7EB" stroke-width="1.5"/>
+  <circle cx="1062" cy="76" r="3" fill="#E5E7EB"/>
+</svg>
